@@ -1,0 +1,6 @@
+keras
+qiskit
+tensorflow
+pillow
+numpy
+tensorrt

@@ -1,0 +1,5 @@
+{
+    "blockSize": 4,
+    "s3ImageUrl": "<image url>",
+    "classicalAlgorithm": "jpeg"
+}

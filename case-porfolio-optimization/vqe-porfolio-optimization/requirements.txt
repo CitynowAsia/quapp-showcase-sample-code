@@ -1,0 +1,4 @@
+numpy
+qiskit-algorithms
+qiskit-finance
+qiskit-optimization

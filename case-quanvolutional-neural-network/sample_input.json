@@ -1,0 +1,199 @@
+{
+    "datasets": [
+        {
+            "type": "TRAIN",
+            "dataGroups": [
+                {
+                    "label": "Pullover",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sandal",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Dress",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Shirt",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sneaker",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Bag",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Trouser",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Ankle boot",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Coat",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "T-shirt/top",
+                    "images": [
+                        "<List image url>"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "TEST",
+            "dataGroups": [
+                {
+                    "label": "Pullover",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sandal",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Dress",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Shirt",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sneaker",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Bag",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Trouser",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Ankle boot",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Coat",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "T-shirt/top",
+                    "images": [
+                        "<List image url>"
+                    ]
+                }
+            ]
+        },
+        {
+            "type": "VALIDATION",
+            "dataGroups": [
+                {
+                    "label": "Pullover",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sandal",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Dress",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Shirt",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Sneaker",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Bag",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Trouser",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Ankle boot",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "T-shirt/top",
+                    "images": [
+                        "<List image url>"
+                    ]
+                },
+                {
+                    "label": "Coat",
+                    "images": [
+                        "<List image url>"
+                    ]
+                }
+            ]
+        }
+    ]
+}
